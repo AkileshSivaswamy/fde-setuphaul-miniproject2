@@ -1,0 +1,72 @@
+-- Q1 Unavailable dock windows marked open in slot inventory.
+[
+  {
+    "slot": "JAI-DOWN",
+    "dock": "D4",
+    "event": "E2",
+    "kind": "maintenance"
+  },
+  {
+    "slot": "REEFER-1730",
+    "dock": "D5",
+    "event": "E1",
+    "kind": "breakdown"
+  }
+]
+-- Q2 Different slot IDs offer overlapping physical capacity on one dock.
+[
+  {
+    "dock": "D1",
+    "slot_a": "JAI-1700",
+    "slot_b": "JAI-1730",
+    "overlap_start": 1050,
+    "overlap_end": 1080
+  }
+]
+-- Q3 Conflicting same-observation ETA values by source.
+[
+  {
+    "shipment": "DEMO-101",
+    "source": "driver",
+    "eta": 985,
+    "other_source": "warehouse estimate",
+    "other_eta": 1015,
+    "difference_minutes": 30
+  }
+]
+-- Q4 Driver identity alone is ambiguous across active shipments.
+[
+  {
+    "driver": "DRV-01",
+    "active_shipments": 2,
+    "shipments": "DEMO-101,DEMO-105"
+  }
+]
+-- Q5 Missing data required for truck/dock feasibility.
+[
+  {
+    "id": "DEMO-106",
+    "kind": "standard",
+    "tonnes": null,
+    "unload": 45
+  }
+]
+-- Q6 Open inventory after local receiving cutoff or outside facility hours.
+[
+  {
+    "facility": "JAI",
+    "slot": "REEFER-2000",
+    "start": 1200,
+    "end": 1260,
+    "cutoff": 1140
+  }
+]
+-- Q7 Driver ETA is not evidence of physical arrival. Gate-in, when present, controls release.
+[
+  {
+    "id": "DEMO-102",
+    "planned_eta": 955,
+    "gate_in": 980,
+    "dock_in": null
+  }
+]

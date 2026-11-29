@@ -1,0 +1,17 @@
+{
+  "requests_sent": 10,
+  "duplicate_http_retries": 1,
+  "simultaneous_batch_processors": 2,
+  "bookings_made": 1,
+  "winner": "DEMO-209",
+  "declined": 9,
+  "double_bookings": 0,
+  "duplicate_active_shipments": 0,
+  "overlapping_active_dock_pairs": 0,
+  "confirmation_records": 1
+}
+PASS: direct insert of distinct JAI-1730 slot is rejected by the interval trigger.
+PASS: current shipment uniqueness and active slot timing protections reject direct writes.
+PASS: invalid driver link, ambiguous repair, stale offer, withdrawal, dock change and preserved appointment.
+PASS: buffered ETA, ordinal selection and offer expiration.
+PASS: scripted workflow ends with exactly one escalation.

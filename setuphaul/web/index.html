@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122329">
+<meta name="description" content="SetuHaul Logistics dock scheduling and cross-team handoffs">
+<title>SetuHaul Dispatch</title>
+<link rel="stylesheet" href="style.css">
+<script src="board.js" defer></script>
+</head>
+<body data-mode="local">
+<aside class="rail">
+  <div class="brand"><span class="mark" aria-hidden="true">S</span><div>SetuHaul<small>DISPATCH CONTROL</small></div></div>
+  <nav aria-label="Kanban boards" id="views"></nav>
+  <div class="rail-foot"><strong>FDE project</strong><span>Synthetic training data</span></div>
+</aside>
+<main>
+  <header class="top"><div><span class="kicker">SETUHAUL LOGISTICS</span><h1 id="title">Operations overview</h1><p id="subtitle"></p></div>
+    <div class="datestamp"><span class="pin"></span> 04 Aug 2026 <span>· 16:30 IST</span></div>
+  </header>
+  <section class="metrics" id="metrics" aria-label="Workflow counts"></section>
+  <section class="toolbar" aria-label="Board controls">
+    <div><h2>Exception board</h2><p id="mode"></p></div>
+    <div class="controls">
+      <label class="sr" for="facility">Filter by facility</label><select id="facility"><option value="">All facilities</option></select>
+      <button class="primary" id="main-action" type="button">Run allocation</button>
+    </div>
+  </section>
+  <section id="replay" class="replay" hidden></section>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <div class="workbench">
+    <section id="board" class="board" aria-label="Kanban columns"></section>
+    <section id="details" class="details" aria-label="Shipment details"></section>
+  </div>
+  <footer id="footer"></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+01. Resolve driver identity
+    input   {"driver": "DRV-01", "shipment": "", "text": "I need a later dock slot."}
+    output  {"state": "clarify", "message": "Identify your shipment in this driver session.", "choices": ["DEMO-101", "DEMO-105"]}
+02. Clarify repair versus arrival
+    input   {"driver": "DRV-01", "shipment": "DEMO-101", "text": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."}
+    output  {"shipment": "DEMO-101", "state": "clarify", "message": "Is the truck drivable? Please give an arrival ETA, including repair and travel."}
+03. Capture the latest finish
+    input   {"driver": "DRV-01", "shipment": "DEMO-101", "text": "Tyre fixed. ETA 16:50. I have a next pickup."}
+    output  {"shipment": "DEMO-101", "state": "clarify", "message": "What is the latest time unloading must finish? Reply with leave by HH:MM."}
+04. Compare windows
+    input   {"driver": "DRV-01", "shipment": "DEMO-101", "text": "Anything after 17:00. I need to leave by 19:00."}
+    output  {"shipment": "DEMO-101", "state": "offered", "message": "Choose a window to request it. Availability can change until confirmed.", "options": [{"id": 1, "slot": "JAI-1700", "dock": "D1", "start": "17:00", "end": "18:00"}, {"id": 2, "slot": "JAI-1730", "dock": "D1", "start": "17:30", "end": "18:30"}, {"id": 3, "slot": "JAI-1800", "dock": "D2", "start": "18:00", "end": "19:00"}]}
+05. Add a competing truck
+    input   {"driver": "DRV-02", "shipment": "DEMO-102", "text": "Can I see options after 17:00?"}
+    output  {"shipment": "DEMO-102", "state": "offered", "message": "Choose a window to request it. Availability can change until confirmed.", "options": [{"id": 4, "slot": "JAI-1700", "dock": "D1", "start": "17:00", "end": "18:00"}, {"id": 5, "slot": "JAI-1730", "dock": "D1", "start": "17:30", "end": "18:30"}, {"id": 6, "slot": "JAI-1800", "dock": "D2", "start": "18:00", "end": "19:00"}]}
+06. Queue DEMO-101 for D1 at 17:00
+    input   {"shipment": "DEMO-101", "offer": 1}
+    output  {"shipment": "DEMO-101", "state": "queued", "message": "Request received. Keep your existing appointment until confirmed.", "request": 1}
+07. Queue DEMO-102 for D1 at 17:00
+    input   {"shipment": "DEMO-102", "offer": 4}
+    output  {"shipment": "DEMO-102", "state": "queued", "message": "Request received. Keep your existing appointment until confirmed.", "request": 2}
+08. Allocate the contested window
+    output  [{"shipment": "DEMO-102", "state": "confirmed", "message": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.", "request": 2}, {"shipment": "DEMO-101", "state": "retry", "message": "JAI-1700 was not granted: Capacity already booked. Your previous appointment is unchanged.", "request": 1}]
+09. Refresh after the preferred slot disappears
+    input   {"shipment": "DEMO-101"}
+    output  {"shipment": "DEMO-101", "state": "offered", "message": "Choose a window to request it. Availability can change until confirmed.", "options": [{"id": 7, "slot": "JAI-1800", "dock": "D2", "start": "18:00", "end": "19:00"}]}
+10. Request the remaining D2 window
+    input   {"shipment": "DEMO-101", "offer": 7}
+    output  {"shipment": "DEMO-101", "state": "queued", "message": "Request received. Keep your existing appointment until confirmed.", "request": 3}
+11. Confirm the second truck
+    output  [{"shipment": "DEMO-101", "state": "confirmed", "message": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST.", "request": 3}]
+12. Record the simulated customer update
+    input   {"shipment": "DEMO-102"}
+    output  {"shipment": "DEMO-102", "state": "confirmed", "message": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."}
+13. Escalate the reefer exception
+    input   {"driver": "DRV-03", "shipment": "DEMO-103", "text": "ETA 17:10. Please reschedule. I need to leave by 19:00."}
+    output  {"shipment": "DEMO-103", "state": "escalated", "message": "Operations will review: No feasible replacement slot. Your appointment has not changed."}
+Escalation packet: {"shipment": "DEMO-103", "driver": "DRV-03", "facility": "Jaipur Distribution Centre", "reason": "No feasible replacement slot", "exception_detail": "ETA 17:10. Please reschedule. I need to leave by 19:00.", "eta_ist": "17:10", "confidence": "Driver declared", "earliest_ist": "Unknown", "leave_by_ist": "19:00", "current_appointment": "OLD-103", "gate_in_ist": "Unknown", "priority": 2, "load": "reefer", "rejected_options": {"OLD-101": "Vehicle or load incompatible", "LIVE-104": "Vehicle or load incompatible", "OLD-103": "Before earliest arrival or requested time", "OLD-102": "Vehicle or load incompatible", "JAI-1700": "Vehicle or load incompatible", "JAI-BLOCK": "Vehicle or load incompatible", "JAI-DOWN": "Vehicle or load incompatible", "HEAVY-1700": "Vehicle or load incompatible", "JAI-1730": "Vehicle or load incompatible", "REEFER-1730": "Dock event blocks this window", "JAI-1800": "Vehicle or load incompatible", "REEFER-2000": "Outside receiving hours or cutoff"}, "owner": "Operations", "requested_action": "Review and contact dispatcher"}
+Executed 13 commands in 63.5 ms locally (no human typing or network time).

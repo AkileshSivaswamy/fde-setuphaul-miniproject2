@@ -1,0 +1,3968 @@
+[
+  {
+    "title": "Start at the command board",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Resolve driver identity",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        }
+      ]
+    },
+    "input": {
+      "driver": "DRV-01",
+      "shipment": "",
+      "text": "I need a later dock slot."
+    },
+    "result": {
+      "state": "clarify",
+      "message": "Identify your shipment in this driver session.",
+      "choices": [
+        "DEMO-101",
+        "DEMO-105"
+      ]
+    }
+  },
+  {
+    "title": "Clarify repair versus arrival",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "clarify",
+          "reason": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup.",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 1,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Is the truck drivable? Please give an arrival ETA, including repair and travel.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        }
+      ]
+    },
+    "input": {
+      "driver": "DRV-01",
+      "shipment": "DEMO-101",
+      "text": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+    },
+    "result": {
+      "shipment": "DEMO-101",
+      "state": "clarify",
+      "message": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+    }
+  },
+  {
+    "title": "Capture the latest finish",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "clarify",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 1,
+          "version": 1,
+          "confidence": "Driver declared",
+          "outcome": "What is the latest time unloading must finish? Reply with leave by HH:MM.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        }
+      ]
+    },
+    "input": {
+      "driver": "DRV-01",
+      "shipment": "DEMO-101",
+      "text": "Tyre fixed. ETA 16:50. I have a next pickup."
+    },
+    "result": {
+      "shipment": "DEMO-101",
+      "state": "clarify",
+      "message": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+    }
+  },
+  {
+    "title": "Compare windows",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "offered",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 2,
+          "confidence": "Driver declared",
+          "outcome": "Choose a window to request it. Availability can change until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": [
+            {
+              "id": 1,
+              "slot": "JAI-1700",
+              "dock": "D1",
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "id": 2,
+              "slot": "JAI-1730",
+              "dock": "D1",
+              "start": "17:30",
+              "end": "18:30"
+            },
+            {
+              "id": 3,
+              "slot": "JAI-1800",
+              "dock": "D2",
+              "start": "18:00",
+              "end": "19:00"
+            }
+          ]
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        }
+      ]
+    },
+    "input": {
+      "driver": "DRV-01",
+      "shipment": "DEMO-101",
+      "text": "Anything after 17:00. I need to leave by 19:00."
+    },
+    "result": {
+      "shipment": "DEMO-101",
+      "state": "offered",
+      "message": "Choose a window to request it. Availability can change until confirmed.",
+      "options": [
+        {
+          "id": 1,
+          "slot": "JAI-1700",
+          "dock": "D1",
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "id": 2,
+          "slot": "JAI-1730",
+          "dock": "D1",
+          "start": "17:30",
+          "end": "18:30"
+        },
+        {
+          "id": 3,
+          "slot": "JAI-1800",
+          "dock": "D2",
+          "start": "18:00",
+          "end": "19:00"
+        }
+      ]
+    }
+  },
+  {
+    "title": "Add a competing truck",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "offered",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Choose a window to request it. Availability can change until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": [
+            {
+              "id": 4,
+              "slot": "JAI-1700",
+              "dock": "D1",
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "id": 5,
+              "slot": "JAI-1730",
+              "dock": "D1",
+              "start": "17:30",
+              "end": "18:30"
+            },
+            {
+              "id": 6,
+              "slot": "JAI-1800",
+              "dock": "D2",
+              "start": "18:00",
+              "end": "19:00"
+            }
+          ]
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "offered",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 2,
+          "confidence": "Driver declared",
+          "outcome": "Choose a window to request it. Availability can change until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": [
+            {
+              "id": 1,
+              "slot": "JAI-1700",
+              "dock": "D1",
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "id": 2,
+              "slot": "JAI-1730",
+              "dock": "D1",
+              "start": "17:30",
+              "end": "18:30"
+            },
+            {
+              "id": 3,
+              "slot": "JAI-1800",
+              "dock": "D2",
+              "start": "18:00",
+              "end": "19:00"
+            }
+          ]
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        }
+      ]
+    },
+    "input": {
+      "driver": "DRV-02",
+      "shipment": "DEMO-102",
+      "text": "Can I see options after 17:00?"
+    },
+    "result": {
+      "shipment": "DEMO-102",
+      "state": "offered",
+      "message": "Choose a window to request it. Availability can change until confirmed.",
+      "options": [
+        {
+          "id": 4,
+          "slot": "JAI-1700",
+          "dock": "D1",
+          "start": "17:00",
+          "end": "18:00"
+        },
+        {
+          "id": 5,
+          "slot": "JAI-1730",
+          "dock": "D1",
+          "start": "17:30",
+          "end": "18:30"
+        },
+        {
+          "id": 6,
+          "slot": "JAI-1800",
+          "dock": "D2",
+          "start": "18:00",
+          "end": "19:00"
+        }
+      ]
+    }
+  },
+  {
+    "title": "Queue DEMO-101 for D1 at 17:00",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-101",
+          "state": "queued",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 2,
+          "confidence": "Driver declared",
+          "outcome": "Request received. Keep your existing appointment until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-102",
+          "state": "offered",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Choose a window to request it. Availability can change until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": [
+            {
+              "id": 4,
+              "slot": "JAI-1700",
+              "dock": "D1",
+              "start": "17:00",
+              "end": "18:00"
+            },
+            {
+              "id": 5,
+              "slot": "JAI-1730",
+              "dock": "D1",
+              "start": "17:30",
+              "end": "18:30"
+            },
+            {
+              "id": 6,
+              "slot": "JAI-1800",
+              "dock": "D2",
+              "start": "18:00",
+              "end": "19:00"
+            }
+          ]
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        }
+      ]
+    },
+    "input": {
+      "shipment": "DEMO-101",
+      "offer": 1
+    },
+    "result": {
+      "shipment": "DEMO-101",
+      "state": "queued",
+      "message": "Request received. Keep your existing appointment until confirmed.",
+      "request": 1
+    }
+  },
+  {
+    "title": "Queue DEMO-102 for D1 at 17:00",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "queued",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Request received. Keep your existing appointment until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-102",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "queued",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 2,
+          "confidence": "Driver declared",
+          "outcome": "Request received. Keep your existing appointment until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        }
+      ]
+    },
+    "input": {
+      "shipment": "DEMO-102",
+      "offer": 4
+    },
+    "result": {
+      "shipment": "DEMO-102",
+      "state": "queued",
+      "message": "Request received. Keep your existing appointment until confirmed.",
+      "request": 2
+    }
+  },
+  {
+    "title": "Allocate the contested window",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "confirmed",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+          "booked_slot": "JAI-1700",
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1700",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "retry",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 2,
+          "confidence": "Driver declared",
+          "outcome": "JAI-1700 was not granted: Capacity already booked. Your previous appointment is unchanged.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 15,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 16,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+        },
+        {
+          "id": 17,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 18,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 19,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Capacity already booked"
+        },
+        {
+          "id": 20,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Preferred option declined. Refresh to check alternatives."
+        }
+      ]
+    },
+    "input": {},
+    "result": [
+      {
+        "shipment": "DEMO-102",
+        "state": "confirmed",
+        "message": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+        "request": 2
+      },
+      {
+        "shipment": "DEMO-101",
+        "state": "retry",
+        "message": "JAI-1700 was not granted: Capacity already booked. Your previous appointment is unchanged.",
+        "request": 1
+      }
+    ]
+  },
+  {
+    "title": "Refresh after the preferred slot disappears",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "confirmed",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+          "booked_slot": "JAI-1700",
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1700",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "offered",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 3,
+          "confidence": "Driver declared",
+          "outcome": "Choose a window to request it. Availability can change until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": [
+            {
+              "id": 7,
+              "slot": "JAI-1800",
+              "dock": "D2",
+              "start": "18:00",
+              "end": "19:00"
+            }
+          ]
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 15,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 16,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+        },
+        {
+          "id": 17,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 18,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 19,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Capacity already booked"
+        },
+        {
+          "id": 20,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Preferred option declined. Refresh to check alternatives."
+        },
+        {
+          "id": 21,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "1 feasible windows at search time"
+        }
+      ]
+    },
+    "input": {
+      "shipment": "DEMO-101"
+    },
+    "result": {
+      "shipment": "DEMO-101",
+      "state": "offered",
+      "message": "Choose a window to request it. Availability can change until confirmed.",
+      "options": [
+        {
+          "id": 7,
+          "slot": "JAI-1800",
+          "dock": "D2",
+          "start": "18:00",
+          "end": "19:00"
+        }
+      ]
+    }
+  },
+  {
+    "title": "Request the remaining D2 window",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-101",
+          "state": "queued",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 3,
+          "confidence": "Driver declared",
+          "outcome": "Request received. Keep your existing appointment until confirmed.",
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-101",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-102",
+          "state": "confirmed",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+          "booked_slot": "JAI-1700",
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1700",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 15,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 16,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+        },
+        {
+          "id": 17,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 18,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 19,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Capacity already booked"
+        },
+        {
+          "id": 20,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Preferred option declined. Refresh to check alternatives."
+        },
+        {
+          "id": 21,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "1 feasible windows at search time"
+        },
+        {
+          "id": 22,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        }
+      ]
+    },
+    "input": {
+      "shipment": "DEMO-101",
+      "offer": 7
+    },
+    "result": {
+      "shipment": "DEMO-101",
+      "state": "queued",
+      "message": "Request received. Keep your existing appointment until confirmed.",
+      "request": 3
+    }
+  },
+  {
+    "title": "Confirm the second truck",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "confirmed",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+          "booked_slot": "JAI-1700",
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1700",
+          "delivered": 0,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "confirmed",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 3,
+          "confidence": "Driver declared",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST.",
+          "booked_slot": "JAI-1800",
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1800",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 15,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 16,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+        },
+        {
+          "id": 17,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 18,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 19,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Capacity already booked"
+        },
+        {
+          "id": 20,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Preferred option declined. Refresh to check alternatives."
+        },
+        {
+          "id": 21,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "1 feasible windows at search time"
+        },
+        {
+          "id": 22,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 23,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 24,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST."
+        },
+        {
+          "id": 25,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 26,
+          "shipment": "DEMO-101",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        }
+      ]
+    },
+    "input": {},
+    "result": [
+      {
+        "shipment": "DEMO-101",
+        "state": "confirmed",
+        "message": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST.",
+        "request": 3
+      }
+    ]
+  },
+  {
+    "title": "Record the simulated customer update",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-102",
+          "state": "confirmed",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+          "booked_slot": "JAI-1700",
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1700",
+          "delivered": 1,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "confirmed",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 3,
+          "confidence": "Driver declared",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST.",
+          "booked_slot": "JAI-1800",
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1800",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-103",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 15,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 16,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+        },
+        {
+          "id": 17,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 18,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 19,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Capacity already booked"
+        },
+        {
+          "id": 20,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Preferred option declined. Refresh to check alternatives."
+        },
+        {
+          "id": 21,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "1 feasible windows at search time"
+        },
+        {
+          "id": 22,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 23,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 24,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST."
+        },
+        {
+          "id": 25,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 26,
+          "shipment": "DEMO-101",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 27,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Notification delivery simulated"
+        }
+      ]
+    },
+    "input": {
+      "shipment": "DEMO-102"
+    },
+    "result": {
+      "shipment": "DEMO-102",
+      "state": "confirmed",
+      "message": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+    }
+  },
+  {
+    "title": "Escalate the reefer exception",
+    "board": {
+      "cards": [
+        {
+          "shipment": "DEMO-103",
+          "state": "escalated",
+          "reason": "ETA 17:10. Please reschedule. I need to leave by 19:00.",
+          "eta": 1030,
+          "earliest": null,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 1,
+          "confidence": "Driver declared",
+          "outcome": "Operations will review: No feasible replacement slot. Your appointment has not changed.",
+          "booked_slot": null,
+          "driver": "DRV-03",
+          "priority": 2,
+          "kind": "reefer",
+          "destination": "Jaipur Distribution Centre",
+          "packet": {
+            "shipment": "DEMO-103",
+            "driver": "DRV-03",
+            "facility": "Jaipur Distribution Centre",
+            "reason": "No feasible replacement slot",
+            "exception_detail": "ETA 17:10. Please reschedule. I need to leave by 19:00.",
+            "eta_ist": "17:10",
+            "confidence": "Driver declared",
+            "earliest_ist": "Unknown",
+            "leave_by_ist": "19:00",
+            "current_appointment": "OLD-103",
+            "gate_in_ist": "Unknown",
+            "priority": 2,
+            "load": "reefer",
+            "rejected_options": {
+              "OLD-101": "Vehicle or load incompatible",
+              "LIVE-104": "Vehicle or load incompatible",
+              "OLD-103": "Before earliest arrival or requested time",
+              "OLD-102": "Vehicle or load incompatible",
+              "JAI-1700": "Vehicle or load incompatible",
+              "JAI-BLOCK": "Vehicle or load incompatible",
+              "JAI-DOWN": "Vehicle or load incompatible",
+              "HEAVY-1700": "Vehicle or load incompatible",
+              "JAI-1730": "Vehicle or load incompatible",
+              "REEFER-1730": "Dock event blocks this window",
+              "JAI-1800": "Vehicle or load incompatible",
+              "REEFER-2000": "Outside receiving hours or cutoff"
+            },
+            "owner": "Operations",
+            "requested_action": "Review and contact dispatcher"
+          },
+          "acknowledged": 0,
+          "current_slot": "OLD-103",
+          "delivered": 0,
+          "eta_label": "17:10",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-102",
+          "state": "confirmed",
+          "reason": "Can I see options after 17:00?",
+          "eta": 980,
+          "earliest": 1020,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 1,
+          "confidence": "Gate verified",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST.",
+          "booked_slot": "JAI-1700",
+          "driver": "DRV-02",
+          "priority": 1,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1700",
+          "delivered": 1,
+          "eta_label": "16:20",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-104",
+          "state": "confirmed",
+          "reason": "Existing unload in progress",
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": "Dock D6 is in use. Existing work is fixed.",
+          "booked_slot": "LIVE-104",
+          "driver": "DRV-04",
+          "priority": 1,
+          "kind": "heavy",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "LIVE-104",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-101",
+          "state": "confirmed",
+          "reason": "Tyre fixed. ETA 16:50. I have a next pickup.",
+          "eta": 1010,
+          "earliest": 1020,
+          "leave_by": 1140,
+          "requires_finish": 1,
+          "version": 3,
+          "confidence": "Driver declared",
+          "outcome": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST.",
+          "booked_slot": "JAI-1800",
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "JAI-1800",
+          "delivered": 0,
+          "eta_label": "16:50",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-105",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-01",
+          "priority": 2,
+          "kind": "standard",
+          "destination": "NCR Receiving Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": "OLD-105",
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-106",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-05",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        },
+        {
+          "shipment": "DEMO-107",
+          "state": "new",
+          "reason": null,
+          "eta": null,
+          "earliest": null,
+          "leave_by": null,
+          "requires_finish": 0,
+          "version": 0,
+          "confidence": null,
+          "outcome": null,
+          "booked_slot": null,
+          "driver": "DRV-06",
+          "priority": 3,
+          "kind": "standard",
+          "destination": "Jaipur Distribution Centre",
+          "packet": null,
+          "acknowledged": null,
+          "current_slot": null,
+          "delivered": 0,
+          "eta_label": "Unknown",
+          "options": []
+        }
+      ],
+      "history": [
+        {
+          "id": 1,
+          "shipment": "DEMO-104",
+          "party": "Gate",
+          "detail": "Gate-in and dock-in recorded"
+        },
+        {
+          "id": 2,
+          "shipment": "DEMO-104",
+          "party": "Warehouse",
+          "detail": "Unload in progress. Appointment fixed."
+        },
+        {
+          "id": 3,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre damaged near Neemrana. Around 90 minutes late. I have another pickup."
+        },
+        {
+          "id": 4,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 5,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Is the truck drivable? Please give an arrival ETA, including repair and travel."
+        },
+        {
+          "id": 6,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Tyre fixed. ETA 16:50. I have a next pickup."
+        },
+        {
+          "id": 7,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "What is the latest time unloading must finish? Reply with leave by HH:MM."
+        },
+        {
+          "id": 8,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Anything after 17:00. I need to leave by 19:00."
+        },
+        {
+          "id": 9,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 10,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Can I see options after 17:00?"
+        },
+        {
+          "id": 11,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 12,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "3 feasible windows at search time"
+        },
+        {
+          "id": 13,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 14,
+          "shipment": "DEMO-102",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 15,
+          "shipment": "DEMO-102",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 16,
+          "shipment": "DEMO-102",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D1, 17:00–18:00 IST."
+        },
+        {
+          "id": 17,
+          "shipment": "DEMO-102",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 18,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 19,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Capacity already booked"
+        },
+        {
+          "id": 20,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Preferred option declined. Refresh to check alternatives."
+        },
+        {
+          "id": 21,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "1 feasible windows at search time"
+        },
+        {
+          "id": 22,
+          "shipment": "DEMO-101",
+          "party": "Operations",
+          "detail": "Request queued for the next allocation batch"
+        },
+        {
+          "id": 23,
+          "shipment": "DEMO-101",
+          "party": "Warehouse",
+          "detail": "Replacement booking committed"
+        },
+        {
+          "id": 24,
+          "shipment": "DEMO-101",
+          "party": "Driver",
+          "detail": "Confirmed at Jaipur Distribution Centre, dock D2, 18:00–19:00 IST."
+        },
+        {
+          "id": 25,
+          "shipment": "DEMO-101",
+          "party": "Dispatcher",
+          "detail": "Revised plan available"
+        },
+        {
+          "id": 26,
+          "shipment": "DEMO-101",
+          "party": "Consignee",
+          "detail": "Arrival update prepared"
+        },
+        {
+          "id": 27,
+          "shipment": "DEMO-102",
+          "party": "Consignee",
+          "detail": "Notification delivery simulated"
+        },
+        {
+          "id": 28,
+          "shipment": "DEMO-103",
+          "party": "Driver",
+          "detail": "ETA 17:10. Please reschedule. I need to leave by 19:00."
+        },
+        {
+          "id": 29,
+          "shipment": "DEMO-103",
+          "party": "Dispatcher",
+          "detail": "Driver assignment matched to shipment"
+        },
+        {
+          "id": 30,
+          "shipment": "DEMO-103",
+          "party": "Operations",
+          "detail": "No feasible replacement slot"
+        },
+        {
+          "id": 31,
+          "shipment": "DEMO-103",
+          "party": "Dispatcher",
+          "detail": "Handoff created for human follow-up"
+        },
+        {
+          "id": 32,
+          "shipment": "DEMO-103",
+          "party": "Consignee",
+          "detail": "Revised arrival pending Operations review"
+        }
+      ]
+    },
+    "input": {
+      "driver": "DRV-03",
+      "shipment": "DEMO-103",
+      "text": "ETA 17:10. Please reschedule. I need to leave by 19:00."
+    },
+    "result": {
+      "shipment": "DEMO-103",
+      "state": "escalated",
+      "message": "Operations will review: No feasible replacement slot. Your appointment has not changed."
+    }
+  }
+]
